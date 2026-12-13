@@ -13,13 +13,11 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: ZZ's Home
+title: Zicong Zhou
 email: asonzzc@gmail.com
-description: >- # this means to ignore newlines until "baseurl:"
-  From Computational Diffeomorphisms to Brain Atlas Construction for Neuroscience Research.
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+description: >-
+  Zicong Zhou is a computational mathematician and research scientist working at the
+  intersection of computational mathematics, neuroimaging, and machine learning.
 # twitter_username: username
 github_username: zicongzhou818
 minimal_mistakes_skin: "dark"
@@ -61,21 +59,21 @@ plugins:
 author:
   name   : "Zicong Zhou"
   avatar : "/assets/images/fluff.jpg"
-  bio    : "I am a computational mathematician specialized in the theories and algorithms of advanced image normalization tools for Neuroscience research."
+  bio    : "Computational mathematician working on neuroimage processing and diffeomorphic registration via AI/ML ."
   links:
     - label: "Google Scholar"
       icon: "fas fa-fw fa-graduation-cap"
-      url: "https://www.researchgate.net/profile/Zicong-Zhou-2?ev=hdr_xprf"
+      url: "https://scholar.google.com/citations?user=7vFZd8IAAAAJ&hl=en"
       
     - label: "ResearchGate"
       icon: "fab fa-fw fa-researchgate"
-      url: "https://scholar.google.com/citations?user=7vFZd8IAAAAJ&hl=en"
+      url: "https://www.researchgate.net/profile/Zicong_Zhou3"
     # - label: "Twitter"
     #   icon: "fab fa-fw fa-twitter-square"
     #   url: "https://twitter.com/"
     - label: "GitHub"
       icon: "fab fa-fw fa-github fa-1.25x"
-      url: "https://https://github.com/zicongzhou818/"
+      url: "https://github.com/zicongzhou818"
     # - label: "Instagram"
     #   icon: "fab fa-fw fa-instagram"
     #   url: "https://instagram.com/"
@@ -112,9 +110,9 @@ defaults:
       layout: single
       author_profile: true
 
-Bio:
-  type: liquid
-  path: /bio/   
+#Bio:
+#  type: liquid
+#  path: /bio/
   
 Research:
   type: liquid
@@ -126,5 +124,5 @@ Publications:
   
 Repositories:
   type: liquid
-  path: /repositiries/
+  path: /repositories/
   

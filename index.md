@@ -4,16 +4,19 @@
 # See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 layout: single
 author_profile: true
+title: " "
+permalink: /
 ---
 
-From Computational Diffeomorphisms to Brain Atlas Construction for Neuroscience Research.
+I am Zicong Zhou, a computational mathematician and research scientist based in the Dallas-Fort Worth area. With a Ph.D. in Applied and Computational Mathematics from the University of Texas at Arlington, my career has spanned mathematical research, neuroimaging, and computational tools for neuroscience research. I have worked as a postdoctoral researcher at Shanghai Jiao Tong University, developed MRI algorithms at Siemens Shanghai Medical Equipment, and conducted neuroimaging research at the University of North Texas Health Science Center.
 
-Doctorate Training:
-- Project 1: The Deformation Method for Grid Generation
-  
-- Project 2: The original version of the Variational Principle method for Grid Generation (old-VP)
-  
-- Project 3: The original optimal control approach to non-rigid image registration based on the constraints specified by the old-VP
-  
-- Project 4: (the primitive version of) the unbiased template generation methodology based on the old-VP 
+I am actively exploring new opportunities where I can bring together computational mathematics, data science, and neuroscience. As agentic AI continues to transform research and discovery, I am excited to share my expertise more effectively, support scientific communities, and help more people turn ambitious ideas into meaningful results.
 
+Explore my [research](/research/), [publications](/publications/), and [open-source projects](/repositories/), or download my [CV](/_data/ZicongZhou_CV_Dry.pdf).
+
+## Research at a glance
+
+- Mathematical foundations for computational diffeomorphisms and grid generation
+- Multi-modal MRI processing, harmonization, segmentation, and registration
+- Scientific machine learning with Python, MATLAB, R, etc.
+- Brain atlas construction and neuroimage processing pipelines
