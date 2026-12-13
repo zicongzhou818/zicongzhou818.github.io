@@ -12,7 +12,7 @@ I am Zicong Zhou, a computational mathematician and research scientist based in 
 
 I am actively exploring new opportunities where I can bring together computational mathematics, data science, and neuroscience. As agentic AI continues to transform research and discovery, I am excited to share my expertise more effectively, support scientific communities, and help more people turn ambitious ideas into meaningful results.
 
-Explore my [research](/research/), [publications](/publications/), and [open-source projects](/repositories/), or download my [CV](/_data/ZicongZhou_CV_Dry.pdf).
+Explore my [research](/research/), [publications](/publications/), and [open-source projects](/repositories/), or download my [CV](/ZicongZhou_CV_Dry.pdf).
 
 ## Research at a glance
 
