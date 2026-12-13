@@ -5,10 +5,17 @@ permalink: /research/
 author_profile: true
 ---
 
+My research lies at the intersection of computational mathematics, numerical analysis, and neuroimage processing. I develop theory and software for real-world MRI data, including structural T1/T2 MRI, diffusion MRI, and functional MRI.
 
+I specialize in computational diffeomorphisms and grid generation. This work led to **VPreg**, an optimal-control framework for 3D non-rigid medical image registration that maps individual anatomy to a population template. I am extending this work through **VPatlas**, a brain-atlas construction method based on VPreg, and through deep-learning successors such as VPNet.
 
-My name is Zicong Zhou, a computational mathematician who has been developing the Deformation/Tensor-Based Morphometry (DBM/TBM) methods for neuroscience research. My primary research lies at the intersection of computational mathematics, numerical analysis, and neuroimage processing + analysis, for both relevant mathematical theories and practical applications to real-world neuroimage data, such as Magnetic Resonance Imaging (MRI) modalities T1, T2, diffusion-MRI, and functional-MRI. 
+## Current directions
 
-I specialize in the domain of grid generation, a subfield of computational diffeomorphisms, which I used for the development of rigorous mathematical frameworks for 3D non-rigid medical image registration. I developed the VPreg framework to map individual brain variabilities accurately from one to another. Currently, I am building a novel Brain Atlas Construction method based on VPreg, which is named VPatlas.
+- Extending VPreg to multi-modal anatomical data with GPU-accelerated solvers
+- Building accurate, reproducible pipelines for segmentation, registration, and harmonization
+- Combining neuroimaging phenotypes with statistical learning and genomic data
+- Developing mathematical and deep-learning methods that remain interpretable and practical
 
-Looking forward, my research is structured into short-term and long-term agendas. In the near future, my goals focus on extending the VPreg framework to handle multi-modal anatomical data, while leveraging GPU-accelerated solvers and numerical optimization techniques to shorten the time-to-solution. Meaning, to make the computational tools faster while keeping accuracy. In the long term, I aim to pioneer advanced multi-modal investigations that fuse high-dimensional neuroimaging phenotypes with complex genomic data, applying high-dimensional probability, statistical learning theory, and stochastic optimization to model complex biological variability. This has the potential to link the image representation and the genomic expression. 
+## Technical toolkit
+
+Python, MATLAB, R, C/C++, Bash, NumPy, SciPy, scikit-learn, PyTorch, TensorFlow/Keras, ANTs, FSL, FreeSurfer, SPM, MRtrix, and DSI Studio.
