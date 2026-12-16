@@ -5,3 +5,5 @@ main:
     url: /publications/
   - title: "Repositories"
     url: /repositories/
+  - title: "Annual Summary"
+    url: /annual-summary/
